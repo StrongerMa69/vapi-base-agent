@@ -1,0 +1,13 @@
+{
+  "name": "routescout-vapi-base-agent",
+  "version": "1.0.0",
+  "description": "Autonomous Base agent buying LI.FI route intelligence via vAPI Call x402 under a hard spending policy. Zero dependencies.",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "probe": "node src/agent.mjs --probe",
+    "pay": "node src/agent.mjs --pay",
+    "test": "node --test test/agent.test.mjs"
+  }
+}
